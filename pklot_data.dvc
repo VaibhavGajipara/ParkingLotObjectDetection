@@ -1,0 +1,6 @@
+outs:
+- md5: 45980d9f774a0efa0c25a444d1069e4c.dir
+  size: 1096289952
+  nfiles: 12419
+  hash: md5
+  path: pklot_data

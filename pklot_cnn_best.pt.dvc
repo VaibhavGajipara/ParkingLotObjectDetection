@@ -1,0 +1,5 @@
+outs:
+- md5: 405eda811c3d2902c90007fbe5556f34
+  size: 1568602
+  hash: md5
+  path: pklot_cnn_best.pt
