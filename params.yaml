@@ -1,0 +1,29 @@
+seed: 41
+
+data:
+  dir: 'C:\Users\HARSHIT\DL_Practicals\Assignment\pklot_data'   # keep single quotes
+  splits: {train: train, valid: valid, test: test}
+  annotation_file: _annotations.coco.json
+  classes: [empty, occupied]      # order matters: 0 = empty, 1 = occupied
+  img_size: 48
+  max_crops_per_image: 10         # 0 = use all
+  min_box_size: 4
+
+model:
+  channels: [32, 64, 128, 256]
+  dropout: 0.3
+  path: pklot_cnn_best.pt
+
+train:
+  epochs: 15
+  batch_size: 256
+  lr: 0.002
+  weight_decay: 0.0001
+  flip_prob: 0.5
+  brightness_jitter: 0.2
+
+eval:
+  batch_size: 512
+  threshold: 0.5
+  sample_crops: 8
+  prediction_images: 3
