@@ -1,4 +1,5 @@
-seed: 41
+
+seed: 42
 
 data:
   dir: 'C:\Users\HARSHIT\DL_Practicals\Assignment\pklot_data'   # keep single quotes
